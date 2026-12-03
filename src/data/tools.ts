@@ -284,6 +284,12 @@ export const defaultCategories: Category[] = [
     color: "bg-violet-600",
     bookmarks: [
       {
+        id: "ecc",
+        title: "ECC",
+        url: "https://github.com/affaan-m/ECC",
+        quotaInfo: "Agent harness 效能優化系統：skills、記憶、安全，支援 Claude Code、Codex、Cursor 等",
+      },
+      {
         id: "superpowers",
         title: "Superpowers",
         url: "https://github.com/obra/superpowers",

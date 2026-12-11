@@ -99,16 +99,22 @@ export const defaultCategories: Category[] = [
         quotaInfo: "每日可獲取新積分: 300點",
       },
       {
-        id: "langchain",
-        title: "LangChain",
-        url: "https://langchain.com",
-        quotaInfo: "開源框架免費使用",
-      },
-      {
         id: "genspark",
         title: "Genspark",
         url: "https://www.genspark.ai/",
         quotaInfo: "100 credits/day",
+      },
+      {
+        id: "muse",
+        title: "Muse",
+        url: "https://muse.ai/",
+        quotaInfo: "Meta 個人 AI Agent，會主動協助並在背景持續執行任務，有免費方案",
+      },
+      {
+        id: "claude-duet",
+        title: "Claude Duet",
+        url: "https://claude.com/product/claude-duet",
+        quotaInfo: "Anthropic 主動型工作 AI Agent，research preview（限美國受邀 Pro/Max 用戶）",
       },
       {
         id: "crew-ai",
